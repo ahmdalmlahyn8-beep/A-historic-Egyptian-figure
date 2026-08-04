@@ -1,0 +1,28 @@
+mark{
+    color: rgb(7, 7, 7);
+    background-color: rgb(252, 250, 250);
+  
+}
+div{
+  text-align: center;
+  background-color:#f9bc60;
+}
+body{
+    background-color: #004643;
+}
+h1{
+    color:#fffffe;
+}
+p{
+    color: #abd1c6;
+}
+a{
+    color: #001e1d;
+    background-color: #f9bc60;
+}
+strong{
+    color: #716040;
+}
+#a1{
+    color: #fffffe;
+}
