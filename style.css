@@ -9,9 +9,11 @@ div{
 }
 body{
     background-color: #004643;
+     font-size: 16px; 
 }
 h1{
     color:#fffffe;
+     font-size: 2rem;
 }
 p{
     color: #abd1c6;
@@ -25,4 +27,10 @@ strong{
 }
 #a1{
     color: #fffffe;
+}
+.container {
+    width: 90%;        /* بدل width: 900px */
+    max-width: 1200px;  /* عشان ميكبرش أوي على الشاشات الكبيرة */
+    margin: 0 auto;
+    padding: 2%;
 }
